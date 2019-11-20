@@ -1,1 +1,1 @@
-Welcome to the vueWorkShop wiki!
+[VueWorkshop - Pasos Previos](https://github.com/arebordelo/vueWorkShop/wiki/Vue-WorkShop)
